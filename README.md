@@ -1,3 +1,3 @@
 # wogithub
 this is my first project 
-<br> Author uday</br>
+<br> Author-Uday S</br>
